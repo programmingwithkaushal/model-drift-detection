@@ -71,3 +71,6 @@ model-drift-evidently/
 - **Data Drift:** By adding Gaussian noise and shifting features, the Evidently report visually highlighted the statistical changes (e.g., changes in distribution for 'mean radius' and 'mean texture').
 - **Target Drift:** Flipping 10% of labels successfully triggered target drift detection, demonstrating how real-world data labels can degrade over time.
 - **Model Performance:** The classification report clearly showed how the simulated drift degraded model accuracy, precision, and recall on the `current.csv` dataset compared to the baseline `reference.csv`. Evidently provides an excellent visual representation of this drop in quality.
+
+## Conclusion
+This project successfully simulates and detects model drift using Evidently AI, providing an essential foundation for production machine learning monitoring.
